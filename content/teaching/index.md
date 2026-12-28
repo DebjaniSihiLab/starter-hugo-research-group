@@ -25,7 +25,7 @@ https://github.com/DebjaniSihiLab/Applied-AI-for-Plant-and-Soil-Systems/tree/mai
 #### Environmental Biogeochemistry (ENVS 333/585), Emory   
 {{% staticref "uploads/Syllabus for Biogeochemistry and Env. Health- Fall 2021.pdf" "newtab" %}}Download Syllabus for Biogeochemistry and Env. Health- Fall 2021{{% /staticref %}}
 
-#### Seminar on Environmenal Issues (ENVS 390), Emory   
+#### Seminar on Environmental Issues (ENVS 390), Emory   
 
 ## Mentored undergraduate and graduate students for research credits:
 

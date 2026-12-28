@@ -27,6 +27,15 @@ organizations:
 
 education:
   courses:
+  - course: MS in Biotechnology
+    institution: Fort Valley State University
+    year: 2024
+  - course: MS in Horticulture (Fruit Science)
+    institution: Lovely Professional University, India
+    year: 2022
+  - course: BS in Agriculture
+    institution: Vasantrao Naik Marathwada Krishi Vidyapeeth, India
+    year: 2020
   # - course: PhD in Earth System Science
   #   institution: Auburn University
   #   year: 2021
@@ -69,12 +78,11 @@ user_groups:
 ---
 
 Srinivas Rao Voruganti is originally from Karimnagar, India. He holds a Bachelor's degree in
-Agriculture from Vasantrao Naik Marathwada Krishi Vidyapeeth (2020) and a Masters. in
+Agriculture from Vasantrao Naik Marathwada Krishi Vidyapeeth (2020) and a Master's in
 Horticulture (Fruit Science) from Lovely Professional University (2022), where his research
 focused on optimizing papaya seed germination using various growing media and growth
 regulators. He later completed a second Master’s degree in Biotechnology at Fort Valley State
 University (2024), working on the synthesis and characterization of zeolite-based nitrogen
-nanofertilizers aimed at improving nitrogen use efficiency. Srinivas is currently a Research
-Assistant in Dr. Debjani Sihi’s lab at NC State University. He will begin his Ph.D. in Soil Science
-at NC State in August 2025. He represents one of the inaugural cohorts of the GRAD-AID for Ag training program at NC State (https://units.cals.ncsu.edu/grad-aid-for-ag-nrt/). His broader research interests include nutrient cycling, microbial
-processes in soil systems, and sustainable land management.
+nanofertilizers aimed at improving nitrogen use efficiency.
+
+Srinivas is a PhD candidate in Soil Science at NC State University in Dr. Debjani Sihi’s lab and an NSF NRT Fellow in the [GRAD-AID for Ag program](https://units.cals.ncsu.edu/grad-aid-for-ag-nrt/). He is also a 2026–2029 [FFAR Fellow](https://storymaps.arcgis.com/stories/e2bccc967349487db3fc1d4a2763b9fd), sponsored by Verdia Diagnostics and KIOTI Tractor. His research covers low-cost soil nitrate sensing, machine learning for soil moisture prediction, nitrogen use efficiency, and the microbial ecology of soil nitrogen cycling.

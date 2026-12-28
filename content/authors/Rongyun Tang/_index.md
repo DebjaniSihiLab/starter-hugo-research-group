@@ -1,10 +1,10 @@
 ---
 # Display name
-title: Rongyuan Tang
+title: Rongyun Tang
 
 # Username (this should match the folder name)
 authors:
-- Rongyuan Tang
+- Rongyun Tang
 
 # Is this the primary user of the site?
 superuser: false

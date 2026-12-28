@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Graduate Student (Visiter)
+role: Graduate Student (Visitor)
 
 # Organizations/Affiliations
 organizations:

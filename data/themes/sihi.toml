@@ -1,0 +1,13 @@
+# Lab colors. Change them here.
+name = "Sihi"
+
+[light]
+  primary = "#cc0000"
+  link = "#b30000"
+  link_hover = "#7a0000"
+  menu_primary = "#ffffff"
+  menu_text = "#333333"
+  menu_text_active = "#cc0000"
+  menu_title = "#1f1f1f"
+  home_section_odd = "#ffffff"
+  home_section_even = "#f6f4f1"
