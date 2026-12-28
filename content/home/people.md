@@ -29,5 +29,5 @@ design:
   show_interests: false
   show_role: true
   show_social: true
-  columns: '2'
+  columns: '1'
 ---

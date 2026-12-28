@@ -3,6 +3,7 @@
 
 title: Understanding biophysical drivers of the CH4 source sink transition in Northern Forests 
 #summary: "Funding source: National Science Foundation, Macrosystem Biology and NEON-Enabled Science  (Award #: DEB-2106137)"
+summary: "Measuring and modeling soil and aboveground methane fluxes to understand what turns northern forests from methane sinks into sources."
 authors: []
 tags: []
 categories: []
@@ -17,7 +18,7 @@ external_link: ""
 image:
   caption: ""
   focal_point: ""
-  preview_only: false
+  preview_only: true
 
 # Custom links (optional).
 #   Uncomment and edit lines below to show custom links.

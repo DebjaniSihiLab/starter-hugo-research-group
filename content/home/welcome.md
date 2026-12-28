@@ -21,18 +21,17 @@ design:
   
   background:
     image: Main Landing Page.jpg
-    image_darken: 0.5
-    image_parallax: true
+    image_darken: 0.45
+    image_parallax: false
     image_position: center
     image_size: cover
     text_color_light: True
   spacing:
-    padding: ["20px", "80px", "20px", "80px"]
+    padding: ["110px", "0", "110px", "0"]
+advanced:
+  css_class: lab-hero
 ---
 
-**Sihi Biogeochemistry Lab**  moved to NC State University. We are currently recruiting postdocs, students, and other researchers. If you are interested in joining our group, please email the PI (Debjani Sihi) at dsihi@ncsu.edu. 
+We measure and model how carbon and trace gases move through soils, from natural to managed ecosystems.
 
-We specialize in measuring and modeling soil organic matter dynamics and trace gas fluxes from natural and managed ecosystems. We enjoy coupling data generated from empirical studies and environmental networks with process-based (aka mechanistic) and AI (or machine learning) models. We use biogeochemical models to evaluate the fate of soil (and ecosystem) carbon (and nutrient) under disturbances in systems ranging from the tropics and subtropics to temperate and temperate-boreal transition zones and soils from forests, wetlands, grasslands, and agricultural landscapes. We are funded by NSF, DOE, USDA, and Valent Biosciences.
-
-
-
+{{% cta cta_link="./currentprojects/" cta_text="Our research" cta_alt_link="./contact/" cta_alt_text="Join us" %}}

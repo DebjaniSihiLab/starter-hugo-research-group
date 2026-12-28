@@ -9,7 +9,7 @@ headless: true
 # Order that this section appears on the page.
 weight: 18
 
-title: Projects
+title: Current Projects
 subtitle: ""
 
 content:
@@ -29,4 +29,5 @@ design:
   #   3 = Card
   #   4 = Citation (publication only)
   view: 3
+  columns: '1'
 ---

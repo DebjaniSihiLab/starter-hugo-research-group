@@ -1,9 +1,80 @@
-// Make page header alignment consistent with widget page header alignment
-.universal-wrapper h1 {
-  text-align: center;
+// Lab design. Colors are in data/themes/sihi.toml, fonts in data/fonts/sihi.toml.
+
+@font-face { font-family: "Roboto Variable"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("../fonts/roboto-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Roboto Variable"; font-style: italic; font-weight: 100 900; font-display: swap; src: url("../fonts/roboto-latin-wght-italic.woff2") format("woff2"); }
+@font-face { font-family: "Roboto Slab Variable"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("../fonts/roboto-slab-latin-wght-normal.woff2") format("woff2"); }
+
+$lab-ink: #1f1f1f;
+$lab-muted: #5f5b57;
+$lab-line: #e3dfda;
+
+h1, h2, h3, h4 { color: $lab-ink; font-weight: 600; line-height: 1.25; }
+.universal-wrapper h1 { text-align: center; }
+
+// Header
+.navbar { border-top: 4px solid $sta-primary; border-bottom: 1px solid $lab-line; box-shadow: none; }
+.navbar-light .navbar-brand { font-family: "Roboto Slab Variable", serif; font-weight: 700; }
+
+// Homepage sections
+.home-section { padding: 64px 0; }
+.home-section > .container { max-width: 1140px; }
+.home-section .section-heading h1 { font-size: 1.9rem; }
+
+.lab-hero {
+  .section-heading, .col-12 { text-align: left !important; }
+  .section-heading h1 { color: #fff; font-size: clamp(2.1rem, 5vw, 3.4rem); font-weight: 700; }
+  p { color: #fff; font-size: 1.25rem; max-width: 34em; }
+  .cta-group { justify-content: flex-start; margin: 1.5rem 0 0; padding: 0; }
+  .cta-group li:first-child { margin-left: 0; padding-left: 0; }
+  .cta-group a:not(.btn) { color: #fff; font-weight: 600; }
+}
+.cta-group { justify-content: center; }
+.btn-primary { border-radius: 4px; font-weight: 600; }
+
+.lab-join { text-align: center; p { max-width: 40em; margin-left: auto; margin-right: auto; } }
+
+// Project cards: equal grid, whole figures
+.home-section .projects-container {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; height: auto !important;
+  .project-item { position: static !important; width: auto !important; margin: 0; padding: 0; transform: none !important; }
+}
+.view-card.card-simple {
+  height: 100%; margin: 0 0 24px; padding: 20px; background: #fff; border: 1px solid $lab-line; border-radius: 6px; box-shadow: none;
+  .article-banner { width: 100%; height: 200px; object-fit: contain; background: #fff; }
+  .article-title { font-family: "Roboto Slab Variable", serif; font-size: 1.08rem; line-height: 1.35; }
+  .summary-link .article-style { color: $lab-muted; font-size: .92rem; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+}
+.home-section .view-card.card-simple { margin: 0; }
+.home-section .projects-container .article-metadata { display: none; }
+
+// People
+.people-widget h2.mb-4 { margin-top: 1.5rem; font-size: 1.35rem; }
+.people-widget .people-person { width: 220px; }
+.people-widget .portrait-title h3 { color: $lab-muted; font-family: "Roboto Variable", sans-serif; font-size: .88rem; font-weight: 400; }
+.people-widget .portrait-title h2 { font-size: 1.05rem; font-weight: 600; }
+.alumni-list {
+  list-style: none; margin: 0; padding: 0; text-align: left;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0 28px;
+  li { margin: 0; padding: 9px 0; border-bottom: 1px solid $lab-line; line-height: 1.35; }
+  a { display: block; font-weight: 600; }
+  span { color: $lab-muted; font-size: .86rem; }
 }
 
-// Center the CTA shortcode button
-.cta-group {
-  justify-content: center;
+// Photo gallery: even square tiles, click to enlarge
+.gallery-grid {
+  display: grid !important; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin: 0; grid-auto-rows: auto !important;
+  .gallery-item, .gallery-item--medium { grid-row: auto !important; grid-column: auto !important; width: auto !important; height: auto !important; margin: 0; aspect-ratio: 1; overflow: hidden; border-radius: 4px; box-shadow: none; }
+  .gallery-item a { display: block; width: 100%; height: 100%; }
+  .gallery-item img { width: 100% !important; height: 100% !important; margin: 0; object-fit: cover; border-radius: 0; box-shadow: none; }
+}
+
+// Footer
+.site-footer { margin-top: 48px; padding: 28px 16px; border-top: 1px solid $lab-line; }
+
+@media (max-width: 600px) {
+  .home-section { padding: 44px 0; }
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .people-widget .people-person { flex: 0 0 50%; width: 50%; max-width: 50%; margin-bottom: 1.25rem; }
+  .people-widget .people-person .avatar { width: 120px; height: 120px; }
+  .alumni-list { grid-template-columns: 1fr 1fr; gap: 0 16px; }
 }

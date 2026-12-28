@@ -6,34 +6,31 @@
 # Appearance
 
 appearance:
-  theme_day: Ocean
+  theme_day: Sihi
   theme_night:
-  font: native
-  font_size: L
+  font: Sihi
+  font_size: M
 
 # SEO
 
 site_type: Organization
 local_business_type: ''
 org_name: ''
-description: My research group description.
+description: Soil biogeochemistry research group at NC State University, measuring and modeling soil organic matter dynamics and trace gas fluxes.
 twitter: ''
 
 # Contact (edit or remove options as required)
 
-email: debjani.sihi@emory.edu
-phone:  404-727-4252
+email: dsihi@ncsu.edu
+phone:  919-513-2465
 address:
-  street: 400 Dowman Drive
-  city: Atlanta
-  region: GA
-  postcode: '30322'
+  street: Plant Sciences Building, 840 Oval Dr, Campus Box 7825
+  city: Raleigh
+  region: NC
+  postcode: '27606'
   country: United States
   country_code: US
-coordinates:
-  latitude: '33.79039'
-  longitude: '-84.32601'
-directions: E528 Math and Science Center, 5th floor
+directions: Office 4168A, Lab 4105
 #office_hours:
 #  - 'Monday 10:00 to 13:00'
 #  - 'Wednesday 09:00 to 10:00'
@@ -118,6 +115,8 @@ map:
   api_key: ''
   zoom: 15
 marketing:
+  seo:
+    description: Soil biogeochemistry research group at NC State University, measuring and modeling soil organic matter dynamics and trace gas fluxes.
   google_analytics: ''
   google_tag_manager: ''
   google_site_verification: ''
@@ -130,3 +129,6 @@ extensions:
     local_backend: false
   academicons:
     enable: true
+
+footer:
+  text: 'Sihi Biogeochemistry Lab · NC State University · [dsihi@ncsu.edu](mailto:dsihi@ncsu.edu)'

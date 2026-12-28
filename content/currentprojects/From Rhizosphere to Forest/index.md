@@ -1,8 +1,11 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
+# No start date known yet, so the date is hidden. Add "date: YYYY-MM-DD" and delete the next line to show it.
+show_date: false
 title: "From Rhizosphere to Forest: Scaling Shifts in Plant-Microbe Interactions in Infected Eastern Hemlocks to Predict Changes in Ecosystem Carbon and Nitrogen Cycling"
 #summary: "Funding source: National Science Foundation, Macrosystem Biology and NEON-Enabled Science  (Award #: DEB-2106137)"
+summary: "How hemlock woolly adelgid infestation alters root and microbial processes in eastern hemlock forests, and what that means for carbon and nitrogen cycling. Funded by the DOE Environmental System Science Program."
 authors: []
 tags: []
 categories: []

@@ -14,7 +14,6 @@ organizations:
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include distributed robotics, mobile computing and programmable matter.
 
 # interests:
 # - SOC
@@ -94,4 +93,4 @@ O: 919-513-2465 | C: 352-222-5655
 
 NC State, Department of Plant and Microbial Biology: https://cals.ncsu.edu/plant-and-microbial-biology/people/debjani-sihi/ 
 NC State, Department of Crop and Soil Sciences: https://cals.ncsu.edu/crop-and-soil-sciences/people/dsihi/ 
-NC Plant Sciences Initiaitve: https://cals.ncsu.edu/psi/people/debjani-sihi/
+NC Plant Sciences Initiative: https://cals.ncsu.edu/psi/people/debjani-sihi/

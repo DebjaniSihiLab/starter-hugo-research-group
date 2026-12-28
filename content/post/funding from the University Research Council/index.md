@@ -6,7 +6,7 @@ image:
   focal_point: "top"
 ---
 
-Yaxi received 1st prize for her talk at the 2024 Southeastern Biogeochemistry Symposium! Congratualtions, Yaxi! 
+Yaxi received 1st prize for her talk at the 2024 Southeastern Biogeochemistry Symposium! Congratulations, Yaxi! 
 
 Murray gave another excellent talk, and Dana presented a great poster too! 
 

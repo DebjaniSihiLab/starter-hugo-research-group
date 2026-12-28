@@ -1,8 +1,11 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
+# No start date known yet, so the date is hidden. Add "date: YYYY-MM-DD" and delete the next line to show it.
+show_date: false
 title: "A Tale of Two Extremes: Temperature Sensitivity of Carbon Loss from Cool and Hot Soils"
 #summary: "Funding source: National Science Foundation, Macrosystem Biology and NEON-Enabled Science  (Award #: DEB-2106137)"
+summary: "How soil carbon loss responds to warming in cold (Arctic/boreal) and hot (tropical) ecosystems. Funded by the DOE Environmental System Science Program."
 authors: []
 tags: []
 categories: []
@@ -39,7 +42,7 @@ url_video: ""
 #   Otherwise, set `slides = ""`.
 slides: ""
 ---
-**Lead PI:** [Debjani Sihi]( {{< relref "/authors/admin" >}} ), Emory University
+**Lead PI:** [Debjani Sihi]( {{< relref "/authors/admin" >}} ), NC State University
 
 **Co-PIs and Collaborators:**
 
